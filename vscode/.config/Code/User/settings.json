@@ -1,0 +1,66 @@
+{
+    "workbench.colorTheme": "Catppuccin Mocha",
+    "editor.rulers": [
+        80,
+        120
+    ],
+    "workbench.colorCustomizations": {
+        "editorRuler.foreground": "#cba6f7"
+    },
+    "debug.allowBreakpointsEverywhere": true,
+    "prettier.bracketSameLine": true,
+    "prettier.singleQuote": true,
+    "prettier.singleAttributePerLine": true,
+    "prettier.useTabs": true,
+    "[html]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[javascript]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[python]": {
+        "editor.formatOnType": true,
+        "editor.defaultFormatter": "ms-python.black-formatter",
+    },
+    "workbench.iconTheme": "catppuccin-mocha",
+    "workbench.startupEditor": "none",
+    "javascript.updateImportsOnFileMove.enabled": "always",
+    "git.autofetch": true,
+    "git.confirmSync": false,
+    "terminal.integrated.commandsToSkipShell": [
+        "matlab.interrupt"
+    ],
+    "explorer.confirmDragAndDrop": false,
+    "typescript.updateImportsOnFileMove.enabled": "always",
+    "editor.formatOnSave": true,
+    "rust-analyzer.workspace.discoverConfig": null,
+    "markdown-preview-enhanced.liveUpdate": true,
+    "markdown-preview-enhanced.previewTheme": "atom-dark.css",
+    "markdown-preview-enhanced.codeBlockTheme": "github-dark.css",
+    "roo-cline.allowedCommands": [
+        "npm test",
+        "npm install",
+        "tsc",
+        "git log",
+        "git diff",
+        "git show"
+    ],
+    "terminal.integrated.fontFamily": "'0xProto Nerd Font Mono'",
+    "go.toolsManagement.autoUpdate": true,
+    "python.analysis.typeCheckingMode": "basic",
+    "files.eol": "\n",
+    "files.insertFinalNewline": true,
+    "editor.defaultFormatter": "ms-python.black-formatter",
+    "workbench.secondarySideBar.defaultVisibility": "hidden",
+    "python.defaultInterpreterPath": "/bin/python3",
+    "remote.autoForwardPortsSource": "hybrid",
+    "makefile.configureOnOpen": true,
+    "diffEditor.ignoreTrimWhitespace": false,
+    "chat.disableAIFeatures": true,
+    "python.terminal.useEnvFile": true,
+    "markdown-mermaid.lightModeTheme": "default",
+    "markdown-mermaid.darkModeTheme": "dark",
+    "workbench.editorAssociations": {
+        "*.md": "vscode.markdown.preview.editor"
+    }
+}
